@@ -1,0 +1,10 @@
+# --- Default: alles ignorieren (außer Verzeichnisse+Git)
+*
+!*/
+!/.gitignore
+!/.gitattributes
+
+# --- Markdown
+!**/*.md
+
+
