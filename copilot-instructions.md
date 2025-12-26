@@ -1,1 +1,3 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Copyright 2025 Marcus-Erich Seidler (zwo940.de) -->
 
